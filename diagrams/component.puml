@@ -1,0 +1,19 @@
+@startuml
+title Componentes principales del sitio ToyoRepuestos
+
+component "Landing Page\n(index.html)" as Landing
+component "Hoja de Estilos\n(styles.css)" as Styles
+component "Recursos Multimedia\n(assets)" as Assets
+component "Servicios Externos" as External
+
+Landing --> Styles : aplica estilos
+Landing --> Assets : carga logo y foto\n`logo-toyorepuestos.png`\n`equipo-toyorepuestos.jpg`
+Landing --> External : integra enlaces
+
+External --> "Google Maps" : iframe de ubicación
+External --> "WhatsApp" : enlace wa.me/584146796363
+External --> "Instagram" : perfil @toyorepuestos.mcbo
+
+Styles ..> "Variables de diseño" : paleta y tipografía
+
+@enduml

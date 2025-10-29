@@ -1,0 +1,31 @@
+@startuml
+title Paquetes y dependencias del proyecto ToyoRepuestos
+
+package "index.html" {
+  [Header]
+  [Main Sections]
+  [Footer]
+}
+
+package "styles.css" {
+  [Variables]
+  [Layouts]
+  [Componentes UI]
+}
+
+package "assets" {
+  [Logo]
+  [Hero Image]
+}
+
+[Header] --> [Variables]
+[Main Sections] --> [Componentes UI]
+[Footer] --> [Componentes UI]
+
+[Layouts] --> [Variables]
+[Componentes UI] --> [Variables]
+
+[Header] --> [Logo]
+[Header] --> [Hero Image]
+
+@enduml

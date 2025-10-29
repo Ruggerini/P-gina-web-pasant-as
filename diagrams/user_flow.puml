@@ -1,0 +1,21 @@
+@startuml
+title Flujo de interacción del visitante
+
+start
+:Usuario abre index.html;
+:Visualiza encabezado y CTA;
+if (¿Necesita repuesto?) then (Sí)
+  :Click en botón WhatsApp;
+  :Abre chat con ToyoRepuestos;
+else (No)
+  if (¿Quiere la dirección?) then (Sí)
+    :Navega a sección Contacto;
+    :Consulta mapa con ubicación;
+  else (No)
+    :Explora servicios, misión y visión;
+  endif
+endif
+:Cierra navegación;
+stop
+
+@enduml
